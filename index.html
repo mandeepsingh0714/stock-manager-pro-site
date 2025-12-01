@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stock Manager Pro – Help & Legal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #141b2f;
+      --accent: #35c08c;
+      --text: #f5f7ff;
+      --muted: #a8b2d1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+        "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #18233d 0, #050814 55%, #020308 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    .shell {
+      width: 100%;
+      max-width: 840px;
+      background: linear-gradient(135deg, #151a2a 0%, #0b1020 100%);
+      border-radius: 20px;
+      border: 1px solid rgba(129, 140, 248, 0.2);
+      box-shadow: 0 30px 80px rgba(15, 23, 42, 0.9);
+      padding: 28px 28px 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .logo-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: radial-gradient(circle at 20% 0%, #4ade80, #22c55e 35%, #16a34a 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 1px rgba(22, 163, 74, 0.5), 0 18px 35px rgba(15, 23, 42, 0.8);
+    }
+    .logo-badge span {
+      font-size: 22px;
+    }
+    h1 {
+      font-size: 24px;
+      letter-spacing: 0.02em;
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 2px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.3fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: radial-gradient(circle at top left, #1f2937 0, #020617 70%);
+      border-radius: 16px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      padding: 18px 18px 16px;
+    }
+    .card h2 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    ul {
+      margin-top: 10px;
+      list-style: none;
+    }
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    a.button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #020617;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 12px;
+      text-decoration: none;
+      border: 1px solid rgba(34, 197, 94, 0.8);
+      box-shadow: 0 8px 18px rgba(34, 197, 94, 0.4);
+    }
+    a.button.secondary {
+      background: transparent;
+      color: var(--muted);
+      border-color: rgba(148, 163, 184, 0.6);
+      box-shadow: none;
+      margin-left: 8px;
+    }
+    .meta {
+      margin-top: 16px;
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .meta a {
+      color: var(--muted);
+      text-decoration: underline;
+      text-decoration-style: dotted;
+    }
+    @media (max-width: 720px) {
+      .shell { padding: 22px 18px 18px; }
+      .grid { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="logo-badge">
+        <span>📊</span>
+      </div>
+      <div>
+        <h1>Stock Manager Pro</h1>
+        <p class="tagline">Help & legal information for the Stock Manager Pro Shopify app.</p>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>About this app</h2>
+        <p>
+          Stock Manager Pro helps Shopify merchants review and update inventory
+          across locations from a single dashboard. This site contains the
+          privacy policy and support information for the app.
+        </p>
+        <ul>
+          <li>Multi-location inventory review and updates.</li>
+          <li>Per-product and per-variant quantity editing.</li>
+          <li>Purchase order and order overview tools.</li>
+        </ul>
+        <a class="button" href="./privacy">View privacy policy</a>
+        <a class="button secondary" href="mailto:mandeepsingh0714@gmail.com">Contact support</a>
+      </article>
+
+      <aside class="card">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="./privacy" style="color:inherit;text-decoration:underline;">Privacy policy</a> for Stock Manager Pro.</li>
+          <li>App listing: Stock Manager Pro on the Shopify App Store (once approved).</li>
+          <li>Demo store: dashly-dev-2 (internal testing only).</li>
+        </ul>
+        <p style="font-size:12px;color:var(--muted);margin-top:10px;">
+          Please use the email link for any questions about data, billing, or technical support.
+        </p>
+      </aside>
+    </section>
+
+    <div class="meta">
+      <span>© <span id="year"></span> Stock Manager Pro. All rights reserved.</span>
+      <span>Maintained by Mandeep Singh (mandeepsingh0714).</span>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
